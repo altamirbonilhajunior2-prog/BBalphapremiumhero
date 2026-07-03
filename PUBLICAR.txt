@@ -1,0 +1,17 @@
+REPOSITÓRIO NOVO COM HERO E TÍTULO BRANCO
+
+Correções aplicadas:
+- Nova foto de fachada no hero.
+- Título branco sobre a fachada:
+  Casa de Alto Padrão à Venda
+  no Alphaville II | Urbanova
+- Galeria mantida.
+- Clube mantido.
+- WhatsApp mantido: (12) 97814-0636.
+- Arquivos prontos para GitHub Pages.
+
+Como publicar:
+1. Crie um repositório novo no GitHub.
+2. Extraia este ZIP.
+3. Envie todo o conteúdo extraído para o repositório.
+4. Settings > Pages > Deploy from branch > main / root.
